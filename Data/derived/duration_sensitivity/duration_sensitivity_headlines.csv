@@ -1,0 +1,16 @@
+metric,scope,duration_years,value,units,note
+trinity_replication,"P4 family, 4% SWR, 30yr, 0bp, 1926-1995 (n=70)",7.0,0.9428571428571428,success_rate,66/70
+trinity_replication,"P4 family, 4% SWR, 30yr, 0bp, 1926-1995 (n=70)",5.0,0.9714285714285714,success_rate,68/70
+trinity_replication,"P4 family, 4% SWR, 30yr, 0bp, 1926-1995 (n=70)",10.0,0.9,success_rate,63/70
+q1_swr_floor,P2 30yr 0bp Q1 (Stressed),5.0,0.0392,decimal,min swr_safemax over 6 Q1 windows; failures at 4%=2
+q1_swr_floor,P2 30yr 0bp Q1 (Stressed),7.0,0.0381,decimal,min swr_safemax over 6 Q1 windows; failures at 4%=2
+q1_swr_floor,P2 30yr 0bp Q1 (Stressed),10.0,0.0364,decimal,min swr_safemax over 6 Q1 windows; failures at 4%=3
+q1_pwr_floor,P2 30yr 0bp Q1 (Stressed),5.0,0.0272,decimal,min pwr_safemax over 6 Q1 windows
+q1_pwr_floor,P2 30yr 0bp Q1 (Stressed),7.0,0.0266,decimal,min pwr_safemax over 6 Q1 windows
+q1_pwr_floor,P2 30yr 0bp Q1 (Stressed),10.0,0.0258,decimal,min pwr_safemax over 6 Q1 windows
+p2_vs_p4_95pct_gap,"restricted_1970_1995, 30yr, 0bp",5.0,-0.6700000000000005,pp,"P2 swr_95=0.0394, P4 swr_95=0.0461"
+p2_vs_p4_95pct_gap,"restricted_1970_1995, 30yr, 0bp",7.0,-0.6600000000000001,pp,"P2 swr_95=0.0383, P4 swr_95=0.0449"
+p2_vs_p4_95pct_gap,"restricted_1970_1995, 30yr, 0bp",10.0,-0.63,pp,"P2 swr_95=0.0368, P4 swr_95=0.0431"
+p2_quintile_stability,"P2 30yr cohorts where Q is same under 5y, 7y, 10y",,0.9230769230769231,fraction,24/26 cohorts unchanged across all 3 durations
+p2_quintile_shift_5y_vs_7y,P2 30yr cohorts that shift Q under 5y vs 7y,5.0,0.0,fraction,0/26 cohorts
+p2_quintile_shift_10y_vs_7y,P2 30yr cohorts that shift Q under 10y vs 7y,10.0,0.07692307692307693,fraction,2/26 cohorts

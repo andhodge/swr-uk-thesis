@@ -1,0 +1,25 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T15:32:19",
+  "rows": 3,
+  "columns": [
+    "pair",
+    "n_overlap",
+    "spearman_corr",
+    "spearman_p_value",
+    "pearson_corr",
+    "pearson_p_value",
+    "exact_quintile_agreement",
+    "exact_quintile_agreement_pct",
+    "within_one_quintile_pct"
+  ],
+  "csv_path": "data/derived/deep_history_rank_correlation.csv",
+  "description": "Cross-portfolio rank correlation diagnostics. Spearman and Pearson on raw ranks plus quintile-agreement metrics. Pairs: P3 vs P4 (n=125, identical universe); P3 vs P2 and P4 vs P2 (n=26, modern overlap).",
+  "source_files": [
+    "data/derived/p3_30yr_quintiles.csv",
+    "data/derived/p4_30yr_quintiles.csv",
+    "data/derived/p2_30yr_quintiles.csv"
+  ],
+  "note": "Ranks for P3-vs-P2 and P4-vs-P2 come from different rank universes (n=26 vs n=125). Spearman within the overlap measures relative ordering within the modern-era subset only; not a same-universe correlation.",
+  "use_case": "Discussion chapter: synchronization of stress and recovery across portfolios."
+}

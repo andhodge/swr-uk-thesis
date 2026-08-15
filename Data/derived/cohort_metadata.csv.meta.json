@@ -1,0 +1,28 @@
+{
+  "description": "Cohort metadata for the eight cohort balance-path figures in Notebook 13.",
+  "saved_at": "2026-05-06T23:09:01",
+  "source_files": [
+    "data/derived/swr_trajectories.parquet",
+    "data/derived/swr_grid_summary.parquet",
+    "data/derived/p2_30yr_quintiles.csv"
+  ],
+  "columns": [
+    "figure_group",
+    "figure_group_label",
+    "portfolio",
+    "start_year",
+    "horizon",
+    "label",
+    "terminal_at_4pct",
+    "summary_terminal",
+    "survival_at_4pct",
+    "first_zero_year",
+    "p2_quintile"
+  ],
+  "figure_groups": {
+    "figure_1": "P3 (100% UK Equity), 1974 vs 1975",
+    "figure_2": "P2 (60/40 Global / UK Gilts), 1970 vs 1973 (Q1 failures)",
+    "figure_3": "P2 (60/40 Global / UK Gilts), 1990 vs 1991 (FX-amplified)",
+    "figure_4": "P4 (US 60/40 Control), 1929 vs 1966 (deep-history anchors)"
+  }
+}

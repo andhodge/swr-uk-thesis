@@ -1,0 +1,24 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-06T18:32:44",
+  "rows": 5106,
+  "columns": [
+    "portfolio",
+    "fee",
+    "start_year",
+    "horizon",
+    "swr_safemax",
+    "pwr_safemax",
+    "terminal_at_4pct",
+    "survival_at_4pct",
+    "infeasible_at_min_swr"
+  ],
+  "parquet_path": "data/derived/swr_grid_summary.parquet",
+  "description": "Per-window SWR summary derived from swr_grid_results.parquet",
+  "source_file": "data/derived/swr_grid_results.parquet",
+  "swr_safemax_definition": "max SWR rate in grid at which window survives full horizon",
+  "pwr_safemax_definition": "max SWR rate in grid at which terminal_real >= initial_balance",
+  "terminal_at_4pct": "real terminal portfolio value at SWR == 4% (quintile ranking input)",
+  "survival_at_4pct": "years of withdrawals successfully completed at SWR == 4%; censored at horizon",
+  "infeasible_at_min_swr": "True if even the lowest grid rate fails over the horizon"
+}

@@ -1,0 +1,31 @@
+{
+  "description": "Per-cohort paired RPI vs CPI swr_safemax comparison.",
+  "saved_at": "2026-05-07T00:30:36",
+  "horizon": 30,
+  "fee": 0.0,
+  "start_year_range": [
+    1988,
+    1995
+  ],
+  "portfolios": [
+    "p1",
+    "p2",
+    "p3"
+  ],
+  "columns": [
+    "portfolio",
+    "start_year",
+    "horizon",
+    "fee",
+    "swr_safemax_rpi",
+    "swr_safemax_cpi",
+    "diff_bp"
+  ],
+  "rows": 24,
+  "format_note": "swr_safemax in decimal; diff_bp in basis points (CPI \u2212 RPI).",
+  "source_files": [
+    "data/derived/cpi_deflated_portfolios_real_annual.csv",
+    "data/derived/swr_grid_summary.parquet",
+    "scripts/swr_engine.py"
+  ]
+}

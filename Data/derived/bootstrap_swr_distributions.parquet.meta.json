@@ -1,0 +1,58 @@
+{
+  "description": "Bootstrap SWR safemax distributions, Politis-Romano stationary block.",
+  "saved_at": "2026-05-06T23:56:36",
+  "n_resamples_per_combo": 10000,
+  "horizon": 30,
+  "fee": 0.0,
+  "initial_balance": 1000000.0,
+  "seed_base": 42,
+  "engine_version": "1.3",
+  "auto_block_lengths": {
+    "p1": 1,
+    "p2": 1,
+    "p3": 1,
+    "p4": 1
+  },
+  "block_lengths_per_portfolio": {
+    "p1": {
+      "L=1": 1,
+      "L=3": 3,
+      "L=5": 5,
+      "L=10": 10,
+      "L=auto": 1
+    },
+    "p2": {
+      "L=1": 1,
+      "L=3": 3,
+      "L=5": 5,
+      "L=10": 10,
+      "L=auto": 1
+    },
+    "p3": {
+      "L=1": 1,
+      "L=3": 3,
+      "L=5": 5,
+      "L=10": 10,
+      "L=auto": 1
+    },
+    "p4": {
+      "L=1": 1,
+      "L=3": 3,
+      "L=5": 5,
+      "L=10": 10,
+      "L=auto": 1
+    }
+  },
+  "columns": [
+    "portfolio",
+    "block_length_label",
+    "block_length_value",
+    "resample_id",
+    "swr_safemax"
+  ],
+  "rows": 200000,
+  "source_files": [
+    "data/derived/portfolios_real_annual.csv",
+    "scripts/swr_engine.py"
+  ]
+}

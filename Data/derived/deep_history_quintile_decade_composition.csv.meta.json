@@ -1,0 +1,19 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T15:32:19",
+  "rows": 76,
+  "columns": [
+    "portfolio",
+    "quintile",
+    "decade",
+    "n"
+  ],
+  "csv_path": "data/derived/deep_history_quintile_decade_composition.csv",
+  "description": "Per-portfolio quintile composition by decade. Long format with portfolio, quintile, decade (e.g., 1870, 1880, ..., 1990), n columns.",
+  "source_files": [
+    "data/derived/p3_30yr_quintiles.csv",
+    "data/derived/p4_30yr_quintiles.csv"
+  ],
+  "decade_definition": "floor(start_year / 10) * 10",
+  "use_case": "Discussion chapter: temporal clustering of stressed and favorable cohorts."
+}

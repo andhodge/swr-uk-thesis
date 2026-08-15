@@ -1,0 +1,31 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-06T19:25:20",
+  "rows": 26,
+  "columns": [
+    "start_year",
+    "end_year",
+    "terminal_at_4pct",
+    "survival_at_4pct",
+    "swr_safemax",
+    "pwr_safemax",
+    "rank",
+    "quintile"
+  ],
+  "csv_path": "data/derived/p2_30yr_quintiles.csv",
+  "description": "P2 30-year quintile assignments by terminal_at_4pct (canonical ranking universe)",
+  "source_file": "data/derived/swr_grid_summary.parquet",
+  "portfolio": "p2",
+  "horizon_years": 30,
+  "fee_basis_bps": 0,
+  "fee_basis_note": "Quintile assignments derived at 0bp; applied across all fee tiers in downstream analysis.",
+  "ranking_variable": "terminal_at_4pct",
+  "ranking_direction": "ascending (Q1 = worst = lowest terminal)",
+  "tie_break_keys": [
+    "survival_at_4pct ASC",
+    "start_year ASC"
+  ],
+  "quintile_sizing": "6/5/5/5/5 from Q1 to Q5 (extra in worst tail)",
+  "failure_count_at_4pct": 2,
+  "use_case": "Notebooks 11+ (quintile macro characterization, Tables A and B)"
+}

@@ -1,0 +1,27 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T16:12:09",
+  "rows": 12,
+  "columns": [
+    "portfolio",
+    "quintile",
+    "n_pairs",
+    "mean_pwr_30",
+    "mean_pwr_60",
+    "mean_delta_bp",
+    "median_delta_bp",
+    "frac_pwr60_lower"
+  ],
+  "csv_path": "data/derived/deep_history_pwr_convergence_quintile.csv",
+  "description": "Per-quintile within-pair PWR convergence for P3 and P4 (extension of NB 12 canonical)",
+  "methodology": "PWR(60) - PWR(30) over identical start_years, 0bp fee, by NB 17 quintile",
+  "quintile_0_meaning": "overall aggregate within-pair (matches NB 12 within_pair rows)",
+  "positive_delta_meaning": "PWR(60) > PWR(30); supports PWR(30) as conservative perpetuity proxy",
+  "source_files": [
+    "data/derived/swr_grid_summary.parquet",
+    "data/derived/p3_30yr_quintiles.csv",
+    "data/derived/p4_30yr_quintiles.csv"
+  ],
+  "use_case": "Discussion appendix: PWR(30) defensibility and quintile-level robustness",
+  "rows_expected": 12
+}

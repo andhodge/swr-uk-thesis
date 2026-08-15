@@ -1,0 +1,29 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T16:12:09",
+  "rows": 30,
+  "columns": [
+    "portfolio",
+    "fee",
+    "quintile",
+    "n_windows",
+    "swr_floor",
+    "pwr_floor"
+  ],
+  "csv_path": "data/derived/deep_history_table_a_long.csv",
+  "horizon_years": 30,
+  "methodology": "min(safemax) within (fee, quintile) group; mirrors NB 12",
+  "quintile_universe": "NB 17 30yr 0bp quintiles by terminal_at_4pct",
+  "source_files": [
+    "data/derived/swr_grid_summary.parquet",
+    "data/derived/p3_30yr_quintiles.csv",
+    "data/derived/p4_30yr_quintiles.csv"
+  ],
+  "portfolios": [
+    "p3",
+    "p4"
+  ],
+  "description": "Deep-history Table A long: SWR/PWR floor by portfolio x quintile x fee",
+  "rows_expected": 30,
+  "use_case": "Cross-portfolio (UK-vs-US) Discussion-chapter comparison"
+}

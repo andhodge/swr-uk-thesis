@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+pyarrow>=14.0
+scipy>=1.11
+scikit-learn>=1.3
+statsmodels>=0.14
+seaborn>=0.13
+jupyter
+xlrd>=2.0
+openpyxl>=3.1

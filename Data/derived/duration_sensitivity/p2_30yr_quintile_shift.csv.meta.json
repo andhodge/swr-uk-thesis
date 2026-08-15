@@ -1,0 +1,20 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-07T20:44:40",
+  "rows": 26,
+  "columns": {
+    "q_5y": "Quintile assignment at 5y UK gilt duration",
+    "q_7y": "Quintile assignment at canonical 7y duration (reference)",
+    "q_10y": "Quintile assignment at 10y UK gilt duration",
+    "shift_5y_minus_7y": "q_5y - q_7y (positive = better quintile under 5y, negative = worse)",
+    "shift_10y_minus_7y": "q_10y - q_7y"
+  },
+  "csv_path": "data/derived/duration_sensitivity/p2_30yr_quintile_shift.csv",
+  "description": "P2 30-year quintile membership shift across durations \u2014 Notebook 16 Step 6",
+  "sources": [
+    "data/derived/p2_30yr_quintiles.csv (canonical 7y)",
+    "data/derived/duration_sensitivity/p2_30yr_quintiles_5y.csv",
+    "data/derived/duration_sensitivity/p2_30yr_quintiles_10y.csv"
+  ],
+  "notebook": "notebooks/analysis/16_duration_sensitivity.ipynb"
+}

@@ -1,0 +1,17 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-07T20:44:40",
+  "rows": 3,
+  "columns": [
+    "duration_years",
+    "duration_label",
+    "q1_n_windows",
+    "q1_failures_at_4pct",
+    "q1_swr_floor",
+    "q1_pwr_floor"
+  ],
+  "csv_path": "data/derived/duration_sensitivity/duration_sensitivity_q1_floor.csv",
+  "description": "P2 Q1 (Stressed) SWR and PWR floors at 5y/7y/10y \u2014 Notebook 16",
+  "methodology": "min(swr_safemax) and min(pwr_safemax) within each duration's Q1 quintile, 0bp fee",
+  "notebook": "notebooks/analysis/16_duration_sensitivity.ipynb"
+}

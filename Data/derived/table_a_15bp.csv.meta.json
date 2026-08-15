@@ -1,0 +1,20 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-06T20:41:09",
+  "rows": 5,
+  "columns": [
+    "quintile",
+    "n_windows",
+    "swr_floor",
+    "pwr_floor"
+  ],
+  "csv_path": "data/derived/table_a_15bp.csv",
+  "source_files": [
+    "data/derived/swr_grid_summary.parquet",
+    "data/derived/p2_30yr_quintiles.csv"
+  ],
+  "fee_tier_note": "15bp is realistic UK retail UCITS ETF; 0bp is academic convention; 30bp upper-end fund.",
+  "description": "Table A headline at 15bp fee",
+  "fee_bps": 15,
+  "parent_long_format": "data/derived/table_a_long.csv"
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Annual UK RPI YoY, CPI YoY, and wedge (RPI \u2212 CPI), 1988+.",
+  "saved_at": "2026-05-07T00:30:36",
+  "columns": [
+    "year",
+    "rpi_yoy",
+    "cpi_yoy",
+    "wedge"
+  ],
+  "rows": 38,
+  "format_note": "All values in decimal form (e.g. 0.04 = 4%).",
+  "source_files": [
+    "data/cleaned/uk_rpi_annual.csv",
+    "data/cleaned/master_monthly.csv (UK_CPI column, year-end aggregation)"
+  ]
+}

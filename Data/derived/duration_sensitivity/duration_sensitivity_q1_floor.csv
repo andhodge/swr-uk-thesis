@@ -1,0 +1,4 @@
+duration_years,duration_label,q1_n_windows,q1_failures_at_4pct,q1_swr_floor,q1_pwr_floor
+5,p2_g5y / 5y,6,2,0.0392,0.0272
+7,p2 / 7y (canonical),6,2,0.0381,0.0266
+10,p2_g10y / 10y,6,3,0.0364,0.0258

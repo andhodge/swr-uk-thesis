@@ -1,0 +1,68 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T15:53:26",
+  "rows": 200,
+  "columns": [
+    "portfolio",
+    "quintile",
+    "variable",
+    "n_valid",
+    "mean",
+    "median",
+    "std"
+  ],
+  "csv_path": "data/derived/deep_history_quintile_macro_profile_long.csv",
+  "source_files": [
+    "data/derived/p3_30yr_quintiles.csv",
+    "data/derived/p4_30yr_quintiles.csv",
+    "data/derived/macro_context.csv"
+  ],
+  "horizon_years": 30,
+  "fee_basis_bps": 0,
+  "variables_count": 20,
+  "variables": [
+    "us_cape",
+    "us_cape_tr",
+    "us_dividend_yield",
+    "uk_jst_dividend_yield",
+    "uk_real_10y_yield",
+    "us_real_10y_yield",
+    "uk_10y_yield",
+    "us_10y_yield",
+    "uk_base_rate",
+    "uk_jst_bond_rate",
+    "uk_jst_bill_rate",
+    "uk_rpi_yoy",
+    "uk_jst_cpi_yoy",
+    "us_cpi_yoy",
+    "gbp_usd",
+    "uk_jst_unemployment",
+    "uk_jst_debt_gdp",
+    "uk_jst_rgdp_pc_growth",
+    "uk_jst_crisis_flag",
+    "uk_jst_eq_capgain"
+  ],
+  "variables_excluded": [
+    "uk_10y_yield_alt (Bloomberg 1989+; redundant with FRED for our window)",
+    "gbp_usd_alt (Bloomberg, identical coverage to FRED; redundant)",
+    "uk_jst_cpi_level (level reference for YoY column; not used as metric)",
+    "uk_jst_rgdp_pc_level (level reference; not used as metric)"
+  ],
+  "note_coverage": "Several modern-only variables (gbp_usd, uk_10y_yield, uk_base_rate, uk_rpi_yoy, real yields) have low or zero coverage for pre-1970/pre-1985 cohorts. n_valid records actual sample size per cell; statistics use skipna=True.",
+  "portfolios": [
+    "p3",
+    "p4"
+  ],
+  "n_windows_per_portfolio": 125,
+  "quintile_universe": "P3 and P4 30-yr 0bp; ranked by terminal_at_4pct (Notebook 17)",
+  "description": "P3 and P4 30-yr deep-history quintile macro profiles (combined long format)",
+  "format": "long; one row per (portfolio, quintile, variable), with mean/median/std as columns",
+  "statistics_columns": [
+    "mean",
+    "median",
+    "std"
+  ],
+  "sample_size_column": "n_valid",
+  "rows_expected": 200,
+  "use_case": "Discussion chapter UK-vs-US comparison; NB 19 cross-portfolio analytics"
+}

@@ -1,0 +1,25 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T15:32:19",
+  "rows": 10,
+  "columns": [
+    "portfolio",
+    "quintile",
+    "n",
+    "terminal_at_4pct_min",
+    "terminal_at_4pct_max",
+    "survival_at_4pct_min",
+    "survival_at_4pct_max",
+    "swr_safemax_min",
+    "swr_safemax_max",
+    "pwr_safemax_min",
+    "pwr_safemax_max"
+  ],
+  "csv_path": "data/derived/deep_history_quintile_boundaries.csv",
+  "description": "Per-quintile statistical boundaries for P3 and P4 deep-history quintiles. Reports min/max of terminal_at_4pct, survival_at_4pct, swr_safemax, pwr_safemax for each portfolio x quintile.",
+  "source_files": [
+    "data/derived/p3_30yr_quintiles.csv",
+    "data/derived/p4_30yr_quintiles.csv"
+  ],
+  "use_case": "Results chapter: explicit citation of quintile cut points; methodology defense."
+}

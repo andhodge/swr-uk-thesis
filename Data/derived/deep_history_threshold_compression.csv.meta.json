@@ -1,0 +1,50 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T16:12:09",
+  "rows": 42,
+  "columns": [
+    "portfolio",
+    "fee",
+    "horizon",
+    "n_windows",
+    "swr_100",
+    "pwr_100",
+    "swr_95",
+    "pwr_95",
+    "swr_90",
+    "pwr_90",
+    "swr_85",
+    "pwr_85",
+    "swr_80",
+    "pwr_80",
+    "spread_swr_bp",
+    "spread_pwr_bp"
+  ],
+  "csv_path": "data/derived/deep_history_threshold_compression.csv",
+  "description": "Long-horizon threshold compression: SWR/PWR at thresholds 100/95/90/85/80 for horizons 30-60 per portfolio per fee. Spread metrics quantify whether thresholds compress or widen with horizon.",
+  "methodology": "np.percentile(safemax, 100 - threshold_pct, method=lower) per (fee, horizon)",
+  "horizons": [
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+  ],
+  "thresholds_pct": [
+    100,
+    95,
+    90,
+    85,
+    80
+  ],
+  "spread_swr_bp_definition": "(SWR_80 - SWR_100) * 10000 in basis points",
+  "spread_pwr_bp_definition": "(PWR_80 - PWR_100) * 10000 in basis points",
+  "source_file": "data/derived/swr_grid_summary.parquet",
+  "use_case": "Methodology defense: durability of SWR thresholds across long horizons",
+  "portfolios": [
+    "p3",
+    "p4"
+  ]
+}

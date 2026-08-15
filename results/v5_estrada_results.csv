@@ -1,0 +1,5 @@
+cohort,portfolio,portfolio_label,start_year,horizon,fee_bp,safemax,arith_mean_real_return,geo_mean_real_return,sd_real_return,actual_terminal_at_safemax,B,n_fail,depletion_freq,depletion_freq_se,mean_terminal_permuted,median_terminal_permuted,classification,role
+1910,P3,"P3 (UK pure equity, real GBP)",1910,30,0,0.0324,0.037793,0.023726,0.175004,715.81,10000,1204,0.1204,0.0033,531070.2,556519.66,sequence-driven,P3 Q1 SWR floor binding cohort
+1929,P4,"P4 (US 60/40, real USD)",1929,30,0,0.0494,0.05979,0.050115,0.144279,5335.74,10000,1689,0.1689,0.0037,817633.79,819160.53,sequence-driven,"Bengen-era Great Depression anchor (P4 Q2, narrative binder)"
+1966,P4,"P4 (US 60/40, real USD)",1966,30,0,0.0375,0.049988,0.041844,0.131279,4817.26,10000,232,0.0232,0.0015,1078636.24,1125845.69,sequence-driven,P4 Q1 SWR floor binding cohort (US stagflation)
+1973,P2,"P2 (modern UK 60/40, real GBP)",1973,30,0,0.0381,0.053194,0.041014,0.156362,821.58,10000,789,0.0789,0.0027,955423.22,1014333.46,sequence-driven,P2 Q1 SWR floor binding cohort (1973-74 stagflation)

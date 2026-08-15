@@ -1,0 +1,48 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-07T20:44:34",
+  "rows": 4600506,
+  "columns": [
+    "portfolio",
+    "fee",
+    "start_year",
+    "horizon",
+    "swr_rate",
+    "success",
+    "terminal_real",
+    "survival_duration"
+  ],
+  "parquet_path": "data/derived/duration_sensitivity/swr_grid_results_alt_duration.parquet",
+  "description": "Alt-duration full SWR grid \u2014 Notebook 16 Step 4a",
+  "portfolios": [
+    "p2_g5y",
+    "p2_g10y",
+    "p4_5y",
+    "p4_10y"
+  ],
+  "fees": [
+    0.0,
+    0.0015,
+    0.003
+  ],
+  "horizons": [
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+  ],
+  "swr_grid_min": 0.01,
+  "swr_grid_max": 0.1,
+  "swr_grid_step": 0.0001,
+  "initial_balance": 1000000.0,
+  "fee_convention": "additive (r_eff = r_real - f)",
+  "depletion_convention": "binary at year level; terminal=0 if balance < withdrawal",
+  "duration_canonical_for_reference": 7.0,
+  "duration_alt_lower": 5.0,
+  "duration_alt_upper": 10.0,
+  "source_portfolios_real_alt_duration_annual": "data/derived/duration_sensitivity/portfolios_real_alt_duration_annual.csv",
+  "notebook": "notebooks/analysis/16_duration_sensitivity.ipynb"
+}

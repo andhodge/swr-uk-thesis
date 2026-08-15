@@ -1,0 +1,27 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-06T20:41:09",
+  "rows": 11,
+  "columns": [
+    "block",
+    "portfolio",
+    "horizon",
+    "n_windows",
+    "median_pwr",
+    "mean_pwr",
+    "n_pairs",
+    "mean_delta_bp",
+    "median_delta_bp",
+    "frac_pwr60_lower"
+  ],
+  "csv_path": "data/derived/pwr_convergence_appendix.csv",
+  "description": "PWR convergence evidence supporting 30yr PWR as perpetuity proxy",
+  "source_files": [
+    "data/derived/swr_grid_summary.parquet"
+  ],
+  "fee_basis_bps": 0,
+  "block_aggregate": "PWR distribution by (portfolio, horizon) at 0bp fee",
+  "block_within_pair": "PWR(60) - PWR(30) on identical start years for P3 and P4",
+  "use_case": "Methodology footnote in thesis; defends 30yr PWR convention",
+  "rows_expected": 11
+}

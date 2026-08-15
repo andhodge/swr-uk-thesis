@@ -1,0 +1,23 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-06T20:41:09",
+  "rows": 5,
+  "columns": [
+    "threshold_pct",
+    "h_30yr",
+    "h_35yr",
+    "h_40yr",
+    "h_45yr",
+    "h_50yr"
+  ],
+  "csv_path": "data/derived/table_b_swr_15bp.csv",
+  "source_files": [
+    "data/derived/swr_grid_summary.parquet",
+    "data/derived/p2_30yr_quintiles.csv"
+  ],
+  "fee_tier_note": "15bp is realistic UK retail UCITS ETF; 0bp is academic convention; 30bp upper-end fund.",
+  "description": "Table B SWR headline at 15bp fee",
+  "fee_bps": 15,
+  "statistic": "swr",
+  "parent_long_format": "data/derived/table_b_long.csv"
+}

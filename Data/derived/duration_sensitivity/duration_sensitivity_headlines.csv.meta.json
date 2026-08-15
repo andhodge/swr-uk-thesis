@@ -1,0 +1,17 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-07T20:44:40",
+  "rows": 15,
+  "columns": [
+    "metric",
+    "scope",
+    "duration_years",
+    "value",
+    "units",
+    "note"
+  ],
+  "csv_path": "data/derived/duration_sensitivity/duration_sensitivity_headlines.csv",
+  "description": "Consolidated duration-sensitivity headline numbers \u2014 Notebook 16",
+  "use_case": "Direct quote in thesis writing (Methodology, Results, Discussion)",
+  "notebook": "notebooks/analysis/16_duration_sensitivity.ipynb"
+}

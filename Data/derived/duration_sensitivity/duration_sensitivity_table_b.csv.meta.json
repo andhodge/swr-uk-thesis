@@ -1,0 +1,22 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-07T20:44:40",
+  "rows": 75,
+  "columns": [
+    "duration_years",
+    "horizon",
+    "threshold_pct",
+    "n_windows",
+    "swr_at_threshold",
+    "pwr_at_threshold"
+  ],
+  "csv_path": "data/derived/duration_sensitivity/duration_sensitivity_table_b.csv",
+  "description": "Table B-style percentile sensitivity (P2 family) across durations \u2014 Notebook 16",
+  "methodology": "np.percentile(safemax, 100-threshold_pct, method=\"lower\") at 0bp fee",
+  "horizons_excluded": [
+    55,
+    60
+  ],
+  "horizons_excluded_reason": "P2 family has n=1 at 55yr, n=0 at 60yr",
+  "notebook": "notebooks/analysis/16_duration_sensitivity.ipynb"
+}

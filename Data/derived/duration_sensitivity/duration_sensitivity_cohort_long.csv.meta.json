@@ -1,0 +1,26 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-07T20:44:40",
+  "rows": 7659,
+  "columns": {
+    "portfolio_family": "p2 (UK 60/40 Global) or p4 (US Control 60/40)",
+    "duration": "5, 7, or 10 years modified duration",
+    "start_year": "Start of retirement window",
+    "end_year": "start_year + horizon - 1",
+    "horizon": "Window length in years",
+    "fee": "Annual fee drag (decimal)",
+    "swr_safemax": "Max sustainable real withdrawal rate (decimal)",
+    "pwr_safemax": "Max SWR preserving real capital (decimal)",
+    "terminal_at_4pct": "Real terminal balance at 4% SWR (\u00a31M initial)",
+    "survival_at_4pct": "Years survived at 4% SWR (= horizon if successful)",
+    "infeasible_at_min_swr": "True if even smallest grid SWR fails"
+  },
+  "csv_path": "data/derived/duration_sensitivity/duration_sensitivity_cohort_long.csv",
+  "description": "Long-format cohort-level swr_safemax sensitivity across durations \u2014 Notebook 16 Step 7",
+  "sources": [
+    "data/derived/swr_grid_summary.parquet (canonical 7y)",
+    "data/derived/duration_sensitivity/swr_grid_summary_alt_duration.parquet"
+  ],
+  "use_case": "Source-of-truth for cohort-level duration-sensitivity analysis in writing",
+  "notebook": "notebooks/analysis/16_duration_sensitivity.ipynb"
+}

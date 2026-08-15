@@ -1,0 +1,30 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-06T20:41:09",
+  "rows": 6,
+  "columns": [
+    "group",
+    "n_windows",
+    "n_failures",
+    "median_completed_years_when_failed",
+    "median_terminal_survivors",
+    "p25_terminal_survivors",
+    "p75_terminal_survivors",
+    "dispersion_ratio_p75_p25"
+  ],
+  "csv_path": "data/derived/table_d_failure_dispersion.csv",
+  "source_files": [
+    "data/derived/swr_grid_summary.parquet",
+    "data/derived/p2_30yr_quintiles.csv"
+  ],
+  "fee_tier_note": "15bp is realistic UK retail UCITS ETF; 0bp is academic convention; 30bp upper-end fund.",
+  "description": "P2 30yr 0bp failure mode and survivor dispersion by quintile + All P2",
+  "portfolio": "p2",
+  "horizon_years": 30,
+  "fee_bps": 0,
+  "swr_evaluated_at": 0.04,
+  "failure_definition": "survival_at_4pct < 30",
+  "survivor_definition": "survival_at_4pct == 30",
+  "rows_expected": 6,
+  "use_case": "Reveals within-quintile dispersion that aggregate stats conceal"
+}

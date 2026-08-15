@@ -1,0 +1,25 @@
+{
+  "description": "Convergence diagnostic for bootstrap percentile estimates (P2 at auto block length).",
+  "saved_at": "2026-05-06T23:56:51",
+  "portfolio": "p2",
+  "block_length": 1,
+  "max_B": 100000,
+  "horizon": 30,
+  "fee": 0.0,
+  "columns": [
+    "B",
+    "swr_p1",
+    "swr_p5",
+    "swr_p10",
+    "swr_p25",
+    "swr_p50",
+    "swr_p75",
+    "swr_p90",
+    "swr_p95",
+    "swr_p99",
+    "swr_mean",
+    "swr_std"
+  ],
+  "rows": 8,
+  "seed": 1041
+}

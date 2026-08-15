@@ -1,0 +1,44 @@
+{
+  "description": "Bootstrap percentile summary with historical-rank comparison.",
+  "saved_at": "2026-05-06T23:56:36",
+  "columns": [
+    "portfolio",
+    "block_length_label",
+    "block_length_value",
+    "n_resamples",
+    "swr_mean",
+    "swr_std",
+    "historical_n_windows",
+    "historical_mean",
+    "historical_p5",
+    "historical_p50",
+    "historical_p95",
+    "swr_p1",
+    "swr_p5",
+    "swr_p10",
+    "swr_p25",
+    "swr_p50",
+    "swr_p75",
+    "swr_p90",
+    "swr_p95",
+    "swr_p99",
+    "diff_p5_bp"
+  ],
+  "rows": 20,
+  "percentiles": [
+    1,
+    5,
+    10,
+    25,
+    50,
+    75,
+    90,
+    95,
+    99
+  ],
+  "source_files": [
+    "data/derived/bootstrap_swr_distributions.parquet",
+    "data/derived/swr_grid_summary.parquet"
+  ],
+  "notes": "All SWR values in decimal form (e.g. 0.04 = 4%). diff_p5_bp is in basis points."
+}

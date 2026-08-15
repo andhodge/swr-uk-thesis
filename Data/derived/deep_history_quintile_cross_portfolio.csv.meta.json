@@ -1,0 +1,33 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T16:12:09",
+  "rows": 75,
+  "columns": [
+    "quintile",
+    "horizon",
+    "fee",
+    "p3_n_windows",
+    "p3_swr_floor",
+    "p3_pwr_floor",
+    "p4_n_windows",
+    "p4_swr_floor",
+    "p4_pwr_floor",
+    "swr_diff_bp_p4_minus_p3",
+    "pwr_diff_bp_p4_minus_p3"
+  ],
+  "csv_path": "data/derived/deep_history_quintile_cross_portfolio.csv",
+  "description": "P3 vs P4 quintile-level SWR/PWR floor comparison across all horizons and fees",
+  "rows_expected": 75,
+  "columns_explained": {
+    "p3_n_windows / p4_n_windows": "Per-quintile sample size at each horizon (shrinks at long horizons)",
+    "swr_diff_bp_p4_minus_p3": "P4 floor minus P3 floor in bps (positive = P4 higher SWR floor)",
+    "pwr_diff_bp_p4_minus_p3": "Same convention for PWR"
+  },
+  "methodology": "min(safemax) within (portfolio, fee, horizon, quintile)",
+  "use_case": "Discussion chapter UK-vs-US side-by-side argument",
+  "source_files": [
+    "data/derived/swr_grid_summary.parquet",
+    "data/derived/p3_30yr_quintiles.csv",
+    "data/derived/p4_30yr_quintiles.csv"
+  ]
+}

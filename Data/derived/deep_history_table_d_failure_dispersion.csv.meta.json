@@ -1,0 +1,29 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T16:12:09",
+  "rows": 12,
+  "columns": [
+    "portfolio",
+    "group",
+    "n_windows",
+    "n_failures",
+    "median_completed_years_when_failed",
+    "median_terminal_survivors",
+    "p25_terminal_survivors",
+    "p75_terminal_survivors",
+    "dispersion_ratio_p75_p25"
+  ],
+  "csv_path": "data/derived/deep_history_table_d_failure_dispersion.csv",
+  "horizon_years": 30,
+  "fee_basis_bps": 0,
+  "methodology": "failure mode (terminal=0) + survivor dispersion (p25/median/p75 of terminal at 4%)",
+  "source_file": "data/derived/swr_grid_summary.parquet",
+  "quintile_universe": "NB 17 30yr 0bp quintiles",
+  "portfolios": [
+    "p3",
+    "p4"
+  ],
+  "description": "Deep-history Table D combined: failure mode + dispersion across P3 and P4",
+  "rows_expected": 12,
+  "use_case": "Discussion: within-quintile heterogeneity comparison UK vs US deep history"
+}

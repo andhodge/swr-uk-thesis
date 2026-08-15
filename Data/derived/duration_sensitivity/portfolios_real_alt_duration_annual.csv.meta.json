@@ -1,0 +1,35 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-07T20:44:32",
+  "rows": 154,
+  "columns": [
+    "year",
+    "p2_g5y",
+    "p2_g10y",
+    "p4_5y",
+    "p4_10y"
+  ],
+  "csv_path": "data/derived/duration_sensitivity/portfolios_real_alt_duration_annual.csv",
+  "description": "Alt-duration portfolio annual real returns \u2014 Notebook 16 Step 3",
+  "portfolios": {
+    "p2_g5y": "60% MSCI World GBP + 40% UK Gilt @ 5y duration; deflated by UK CPI/RPI splice",
+    "p2_g10y": "60% MSCI World GBP + 40% UK Gilt @ 10y duration; deflated by UK CPI/RPI splice",
+    "p4_5y": "60% S&P 500 + 40% US 10Y Treasury @ 5y duration; deflated by Shiller CPI",
+    "p4_10y": "60% S&P 500 + 40% US 10Y Treasury @ 10y duration; deflated by Shiller CPI"
+  },
+  "eq_weight": 0.6,
+  "bd_weight": 0.4,
+  "rpi_splice_first_year": 1948,
+  "sources_bond": {
+    "p2_g5y": "data/derived/duration_sensitivity/uk_gilt_tr_5y_annual.csv",
+    "p2_g10y": "data/derived/duration_sensitivity/uk_gilt_tr_10y_annual.csv",
+    "p4_5y": "data/derived/duration_sensitivity/us_treasury_10y_5y_annual.csv",
+    "p4_10y": "data/derived/duration_sensitivity/us_treasury_10y_10y_annual.csv"
+  },
+  "sources_equity": {
+    "msci_world_gbp_annual": "data/derived/msci_world_gbp_annual.csv",
+    "sp500_tr_annual": "data/derived/sp500_tr_annual.csv"
+  },
+  "notebook": "notebooks/analysis/16_duration_sensitivity.ipynb",
+  "note_excluded": "P2_g7y and P4_7y are control rebuilds for Gate C. They reproduce canonical p2 and p4 (in portfolios_real_annual.csv) and are not saved separately here."
+}

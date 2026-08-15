@@ -1,0 +1,16 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-07T20:44:34",
+  "rows": 5106,
+  "columns": {
+    "swr_safemax": "max SWR rate at which window survives full horizon (0.0 if none)",
+    "pwr_safemax": "max SWR rate at which terminal_real >= initial_balance",
+    "terminal_at_4pct": "terminal_real at swr_rate=0.04",
+    "survival_at_4pct": "survival_duration at swr_rate=0.04",
+    "infeasible_at_min_swr": "True if even smallest grid rate fails"
+  },
+  "parquet_path": "data/derived/duration_sensitivity/swr_grid_summary_alt_duration.parquet",
+  "description": "Alt-duration per-window summary \u2014 Notebook 16 Step 4b",
+  "derived_from": "data/derived/duration_sensitivity/swr_grid_results_alt_duration.parquet",
+  "notebook": "notebooks/analysis/16_duration_sensitivity.ipynb"
+}

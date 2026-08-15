@@ -1,0 +1,43 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-06T20:41:09",
+  "rows": 75,
+  "columns": [
+    "fee",
+    "threshold_pct",
+    "horizon",
+    "n_windows",
+    "swr",
+    "pwr"
+  ],
+  "csv_path": "data/derived/table_b_long.csv",
+  "source_files": [
+    "data/derived/swr_grid_summary.parquet",
+    "data/derived/p2_30yr_quintiles.csv"
+  ],
+  "fee_tier_note": "15bp is realistic UK retail UCITS ETF; 0bp is academic convention; 30bp upper-end fund.",
+  "description": "Unconditional P2 SWR and PWR by success threshold \u00d7 duration \u00d7 fee",
+  "cell_convention": "percentile of safemax distribution at (100 - threshold_pct), method=lower",
+  "portfolio": "p2",
+  "thresholds_pct": [
+    100,
+    95,
+    90,
+    85,
+    80
+  ],
+  "horizons": [
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "fee_tiers_bps": [
+    0,
+    15,
+    30
+  ],
+  "horizon_55yr_excluded": "sample size n=1 makes percentile meaningless",
+  "rows_expected": 75
+}

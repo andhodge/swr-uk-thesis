@@ -1,0 +1,17 @@
+{
+  "description": "CPI-deflated portfolio real returns for P1, P2, P3 (1988-2024).",
+  "saved_at": "2026-05-07T00:30:36",
+  "derivation": "r_real_cpi = (1 + r_real_rpi) \u00d7 (1 + rpi_yoy) / (1 + cpi_yoy) - 1",
+  "columns": [
+    "year",
+    "p1",
+    "p2",
+    "p3"
+  ],
+  "rows": 38,
+  "format_note": "All return values in decimal form.",
+  "source_files": [
+    "data/derived/portfolios_real_annual.csv (RPI-deflated)",
+    "data/derived/cpi_rpi_wedge_annual.csv"
+  ]
+}

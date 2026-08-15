@@ -1,0 +1,35 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T16:12:09",
+  "rows": 5,
+  "columns": [
+    "threshold_pct",
+    "h_30yr",
+    "h_35yr",
+    "h_40yr",
+    "h_45yr",
+    "h_50yr"
+  ],
+  "csv_path": "data/derived/p3_table_b_swr_15bp.csv",
+  "horizons": [
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "thresholds_pct": [
+    100,
+    95,
+    90,
+    85,
+    80
+  ],
+  "cell_convention": "np.percentile(safemax, 100 - threshold_pct, method=lower); mirrors NB 12",
+  "source_file": "data/derived/swr_grid_summary.parquet",
+  "portfolio": "p3",
+  "fee_bps": 15,
+  "statistic": "swr",
+  "description": "P3 Table B SWR @ 15bp (5 rows x 5 horizons)",
+  "parent_long_format": "data/derived/p3_table_b_long.csv"
+}

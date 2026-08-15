@@ -1,0 +1,18 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-07T20:44:40",
+  "rows": 6,
+  "columns": [
+    "duration_years",
+    "portfolio",
+    "n_windows",
+    "swr_floor",
+    "swr_95pct",
+    "swr_median",
+    "pwr_95pct"
+  ],
+  "csv_path": "data/derived/duration_sensitivity/duration_sensitivity_cross_portfolio.csv",
+  "description": "P2-vs-P4 cross-portfolio sensitivity at restricted 1970-1995, 30yr, 0bp \u2014 NB 16",
+  "methodology": "np.percentile method=\"lower\" for thresholds; min for floor",
+  "notebook": "notebooks/analysis/16_duration_sensitivity.ipynb"
+}

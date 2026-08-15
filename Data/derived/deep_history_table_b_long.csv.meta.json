@@ -1,0 +1,38 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T16:12:09",
+  "rows": 150,
+  "columns": [
+    "portfolio",
+    "fee",
+    "threshold_pct",
+    "horizon",
+    "n_windows",
+    "swr",
+    "pwr"
+  ],
+  "csv_path": "data/derived/deep_history_table_b_long.csv",
+  "horizons": [
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "thresholds_pct": [
+    100,
+    95,
+    90,
+    85,
+    80
+  ],
+  "cell_convention": "np.percentile(safemax, 100 - threshold_pct, method=lower); mirrors NB 12",
+  "source_file": "data/derived/swr_grid_summary.parquet",
+  "portfolios": [
+    "p3",
+    "p4"
+  ],
+  "description": "Deep-history Table B long: SWR/PWR by portfolio x threshold x horizon x fee",
+  "rows_expected": 150,
+  "use_case": "Cross-portfolio Discussion-chapter analysis and threshold compression"
+}

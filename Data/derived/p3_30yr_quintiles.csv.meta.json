@@ -1,0 +1,36 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T15:32:19",
+  "rows": 125,
+  "columns": [
+    "start_year",
+    "end_year",
+    "terminal_at_4pct",
+    "survival_at_4pct",
+    "swr_safemax",
+    "pwr_safemax",
+    "rank",
+    "quintile"
+  ],
+  "csv_path": "data/derived/p3_30yr_quintiles.csv",
+  "description": "P3 30-year quintile assignments by terminal_at_4pct (deep-history extension of canonical NB 10 methodology)",
+  "source_file": "data/derived/swr_grid_summary.parquet",
+  "portfolio": "p3",
+  "horizon_years": 30,
+  "fee_basis_bps": 0,
+  "fee_basis_note": "Quintile assignments derived at 0bp; applied across all fee tiers in downstream NB 18 / 19 analysis.",
+  "ranking_variable": "terminal_at_4pct",
+  "ranking_direction": "ascending (Q1 = worst = lowest terminal)",
+  "tie_break_keys": [
+    "survival_at_4pct ASC",
+    "start_year ASC"
+  ],
+  "quintile_sizing": "25/25/25/25/25 from Q1 to Q5 (generalised NB 10 rule: extras to lowest-rank quintiles)",
+  "failure_count_at_4pct": 15,
+  "n_windows": 125,
+  "start_year_range": [
+    1872,
+    1996
+  ],
+  "use_case": "Notebooks 18-19 (deep-history quintile macro characterization and Tables A/B/D analogs)"
+}

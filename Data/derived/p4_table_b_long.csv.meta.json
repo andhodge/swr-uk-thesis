@@ -1,0 +1,33 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T16:12:09",
+  "rows": 75,
+  "columns": [
+    "fee",
+    "threshold_pct",
+    "horizon",
+    "n_windows",
+    "swr",
+    "pwr"
+  ],
+  "csv_path": "data/derived/p4_table_b_long.csv",
+  "horizons": [
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "thresholds_pct": [
+    100,
+    95,
+    90,
+    85,
+    80
+  ],
+  "cell_convention": "np.percentile(safemax, 100 - threshold_pct, method=lower); mirrors NB 12",
+  "source_file": "data/derived/swr_grid_summary.parquet",
+  "portfolio": "p4",
+  "description": "P4 Table B long: SWR/PWR by threshold x horizon x fee",
+  "rows_expected": 75
+}

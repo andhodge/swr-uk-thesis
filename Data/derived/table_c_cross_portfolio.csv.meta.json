@@ -1,0 +1,43 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-06T20:41:09",
+  "rows": 12,
+  "columns": [
+    "portfolio",
+    "fee",
+    "sample",
+    "n_windows",
+    "swr_100",
+    "swr_95",
+    "swr_90",
+    "pwr_100",
+    "pwr_95",
+    "mean_swr_safemax"
+  ],
+  "csv_path": "data/derived/table_c_cross_portfolio.csv",
+  "source_files": [
+    "data/derived/swr_grid_summary.parquet",
+    "data/derived/p2_30yr_quintiles.csv"
+  ],
+  "fee_tier_note": "15bp is realistic UK retail UCITS ETF; 0bp is academic convention; 30bp upper-end fund.",
+  "description": "Cross-portfolio comparison at 30yr, with full and restricted_1970_1995 sample variants",
+  "horizon_years": 30,
+  "portfolios": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+  ],
+  "fee_tiers_bps": [
+    0,
+    15
+  ],
+  "sample_variants": [
+    "full",
+    "restricted_1970_1995"
+  ],
+  "sample_full_note": "P1/P2 only have 1970-1995 coverage; this row appears once with sample=restricted_1970_1995",
+  "cell_convention": "percentile of safemax distribution at (100 - threshold_pct), method=lower",
+  "rows_expected": 12,
+  "use_case": "Apples-to-apples and full-history cross-portfolio comparison for thesis"
+}

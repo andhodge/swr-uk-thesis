@@ -1,0 +1,24 @@
+{
+  "engine_version": "1.3",
+  "saved_at": "2026-05-09T16:12:09",
+  "rows": 5,
+  "columns": [
+    "quintile",
+    "n_windows",
+    "swr_floor",
+    "pwr_floor"
+  ],
+  "csv_path": "data/derived/p3_table_a_15bp.csv",
+  "horizon_years": 30,
+  "methodology": "min(safemax) within (fee, quintile) group; mirrors NB 12",
+  "quintile_universe": "NB 17 30yr 0bp quintiles by terminal_at_4pct",
+  "source_files": [
+    "data/derived/swr_grid_summary.parquet",
+    "data/derived/p3_30yr_quintiles.csv",
+    "data/derived/p4_30yr_quintiles.csv"
+  ],
+  "portfolio": "p3",
+  "fee_bps": 15,
+  "description": "P3 30-yr Table A at 15bp fee (5 rows, one per quintile)",
+  "parent_long_format": "data/derived/p3_table_a_long.csv"
+}
